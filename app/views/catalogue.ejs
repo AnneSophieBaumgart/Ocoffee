@@ -4,13 +4,14 @@
   <section id="catalog">
     <h1>Notre catalogue</h1>
 
+
     <div class="articles only-display-3-articles" id="articles-list">
-      <article>
-        <% cafes.forEach(cafe=> { %>
-          <img src="../images/coffees/295432730.png" alt="<%= cafe.name %>" />
+      <% cafes.forEach(cafe=> { %>
+        <article>
+          <img src="/images/coffees/295432730.png" alt="<%= cafe.name %>" />
           <div>
             <h2>
-              <%= cafe.name %>
+              <%= cafe.nom %>
             </h2>
             <p>Origine <%= cafe.origine %>
             </p>
@@ -19,9 +20,11 @@
             </p>
             <a class="button-outline" href="#">Voir le détail</a>
           </div>
-          <% }) %>
-      </article>
+        </article>
+        <% }) %>
     </div>
+
+
 
     <button class="button" id="see-all-products-button">
       Voir tous les produits
