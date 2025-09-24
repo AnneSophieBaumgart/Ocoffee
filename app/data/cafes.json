@@ -1,0 +1,184 @@
+[
+  {
+    "nom": "Espresso",
+    "description": "Café fort et concentré préparé en faisant passer de l'eau chaude à travers du café finement moulu.",
+    "reference": 100955890,
+    "origine": "Italie",
+    "prix_kg": 20.99,
+    "caracteristiques": [
+      "Corsé",
+      "Épicé"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Columbian",
+    "description": "Café moyennement corsé avec une acidité vive et une saveur riche.",
+    "reference": 100955894,
+    "origine": "Colombie",
+    "prix_kg": 18.75,
+    "caracteristiques": [
+      "Acide"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Ethiopian Yirgacheffe",
+    "description": "Réputé pour son arôme floral, son acidité vive et ses notes de saveur citronnée.",
+    "reference": 105589090,
+    "origine": "Éthiopie",
+    "prix_kg": 22.50,
+    "caracteristiques": [
+      "Doux",
+      "Fruité"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Brazilian Santos",
+    "description": "Café doux et lisse avec un profil de saveur de noisette.",
+    "reference": 134009550,
+    "origine": "Brésil",
+    "prix_kg": 17.80,
+    "caracteristiques": [
+      "Doux"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Guatemalan Antigua",
+    "description": "Café corsé avec des nuances chocolatées et une pointe d'épice.",
+    "reference": 256505890,
+    "origine": "Guatemala",
+    "prix_kg": 21.25,
+    "caracteristiques": [
+      "Corsé"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Kenyan AA",
+    "description": "Café complexe connu pour son acidité rappelant le vin et ses saveurs fruitées.",
+    "reference": 295432730,
+    "origine": "Kenya",
+    "prix_kg": 23.70,
+    "caracteristiques": [
+      "Doux",
+      "Acide"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Sumatra Mandheling",
+    "description": "Café profond et terreux avec un corps lourd et une faible acidité.",
+    "reference": 302932754,
+    "origine": "Indonésie",
+    "prix_kg": 19.95,
+    "caracteristiques": [
+      "Corsé"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Costa Rican Tarrazu",
+    "description": "Café vif et net avec une finition propre et une acidité vive.",
+    "reference": 327302954,
+    "origine": "Costa Rica",
+    "prix_kg": 24.50,
+    "caracteristiques": [
+      "Acide"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Vietnamese Robusta",
+    "description": "Café audacieux et fort avec une saveur robuste distinctive.",
+    "reference": 549549090,
+    "origine": "Vietnam",
+    "prix_kg": 16.75,
+    "caracteristiques": [
+      "Épicé"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Tanzanian Peaberry",
+    "description": "Acidité vive avec un profil de saveur rappelant le vin et un corps moyen.",
+    "reference": 582954954,
+    "origine": "Tanzanie",
+    "prix_kg": 26.80,
+    "caracteristiques": [
+      "Fruité",
+      "Corsé"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Jamaican Blue Mountain",
+    "description": "Reconnu pour sa saveur douce, son acidité vive et son absence d'amertume.",
+    "reference": 589100954,
+    "origine": "Jamaïque",
+    "prix_kg": 39.25,
+    "caracteristiques": [
+      "Doux"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Rwandan Bourbon",
+    "description": "Café avec des notes florales prononcées, une acidité vive et un corps moyen.",
+    "reference": 650753915,
+    "origine": "Rwanda",
+    "prix_kg": 21.90,
+    "caracteristiques": [
+      "Fruité"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Panamanian Geisha",
+    "description": "Café rare aux arômes floraux complexes, une acidité brillante et un profil de saveur distinctif.",
+    "reference": 795501340,
+    "origine": "Panama",
+    "prix_kg": 42.00,
+    "caracteristiques": [
+      "Fruité"
+    ],
+    "disponible": true
+  },
+  {
+    "nom": "Peruvian Arabica",
+    "description": "Café équilibré avec des notes de chocolat, une acidité modérée et un corps velouté.",
+    "reference": 954589100,
+    "origine": "Pérou",
+    "prix_kg": 19.40,
+    "caracteristiques": [
+      "Corsé",
+      "Chocolaté"
+    ],
+    "disponible": false
+  },
+  {
+    "nom": "Hawaiian Kona",
+    "description": "Café rare au goût riche, une acidité douce et des nuances subtiles.",
+    "reference": 958090105,
+    "origine": "Hawaï",
+    "prix_kg": 55.75,
+    "caracteristiques": [
+      "Doux"
+    ],
+    "disponible": false
+  },
+  {
+    "nom": "Nicaraguan Maragogipe",
+    "description": "Café avec des notes de fruits, une acidité vive et un corps plein.",
+    "reference": 691550753,
+    "origine": "Nicaragua",
+    "prix_kg": 28.60,
+    "caracteristiques": [
+      "Corsé",
+      "Fruité"
+    ],
+    "disponible": false
+  }
+]

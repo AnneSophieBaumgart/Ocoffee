@@ -1,0 +1,31 @@
+{
+  "name": "sb04_ocoffee-annesophiebaumgart",
+  "version": "1.0.0",
+  "description": "## Information du projet",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/O-clock-Dundee/SB04_ocoffee-AnneSophieBaumgart.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/O-clock-Dundee/SB04_ocoffee-AnneSophieBaumgart/issues"
+  },
+  "homepage": "https://github.com/O-clock-Dundee/SB04_ocoffee-AnneSophieBaumgart#readme",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
