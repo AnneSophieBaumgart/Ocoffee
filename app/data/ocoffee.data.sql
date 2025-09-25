@@ -46,7 +46,7 @@ INSERT INTO coffee (name, description, reference, country_id, price, available) 
     ('Nicaraguan Maragogipe', 'Café avec des notes de fruits, une acidité vive et un corps plein.', '691550753', (SELECT id FROM country WHERE name = 'Nicaragua'), 28.6, false);
 
 -- Associations café-catégorie
-INSERT INTO coffee_has_flavor (coffe_id, flavor_id) VALUES
+INSERT INTO coffee_has_flavor (coffee_id, flavor_id) VALUES
     ((SELECT id FROM coffee WHERE reference = '100955890'), (SELECT id FROM flavor WHERE name = 'Corsé')),
     ((SELECT id FROM coffee WHERE reference = '100955890'), (SELECT id FROM flavor WHERE name = 'Épicé')),
     ((SELECT id FROM coffee WHERE reference = '100955894'), (SELECT id FROM flavor WHERE name = 'Acide')),
