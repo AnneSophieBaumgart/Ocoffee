@@ -1,29 +1,32 @@
-DROP TABLE IF EXISTS "cafes";
-DROP TABLE IF EXISTS "caracteristiques";
-DROP TABLE IF EXISTS "pays";
+DROP TABLE IF EXISTS "coffee";
+DROP TABLE IF EXISTS "flavor";
+DROP TABLE IF EXISTS "country";
+DROP TABLE IF EXISTS "coffee_has_flavor";
 
 
 
-CREATE TABLE IF NOT EXISTS 'cafes' {
-  "id" SERIAL PRIMARY KEY,
-  "referecences" VARCHAR(128) UNIQUE,
-  "nom" VARCHAR(100) NOT NULL,
+CREATE TABLE 'coffee' (
+  "id" INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "reference" CHAR(9) NOT NULL UNIQUE,
+  "name" VARCHAR (128) NOT NULL UNIQUE,
   "description" TEXT NOT NULL,
-  "prix_kilo" DECIMAL(10, 2) NOT NULL,
-  "disponibilite" BOOLEAN DEFAULT TRUE,
-  "pays_id" INT NOT NULL,
-  "caracteristique_id" INT NOT NULL,
-  -- clés étrangères :
-  FOREIGN KEY (pays_id) REFERENCES Pays(id),
-  FOREIGN KEY (caracteristique_id) REFERENCES caracteristiques(id)
-};
+  "price" DECIMAL NOT NULL,
+  "available" BOOLEAN NOT NULL,
+  "country__id" INT REFERENCES "country" ("id")
+);
 
-CREATE TABLE IF NOT EXIST 'pays' {
-  "id" SERIAL PRIMARY KEY,
-  "nom_pays" VARCHAR(100) UNIQUE NOT NULL
-};
+CREATE TABLE 'country' (
+  "id" INT GENERATED ALWAYS as IDENTITY PRIMARY KEY,
+  "name" VARCHAR(128) NOT NULL UNIQUE
+);
 
-CREATE TABLE IF NOT EXIST 'caracteristiques' {
-  "id" SERIAL PRIMARY KEY,
-  "nom_caractere" VARCHAR(100) NOT NULL
-};
+CREATE TABLE 'flavor' (
+  "id" INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "name" VARCHAR(128) NOT NULL UNIQUE
+);
+
+CREATE TABLE 'coffee_has_flavor' (
+  "id" INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  "coffee_id" INT REFERENCES "coffee" ("id"),
+  "flavor_id" INT REFERENCES "flavor" ("id")
+);

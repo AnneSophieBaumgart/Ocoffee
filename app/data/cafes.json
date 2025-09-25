@@ -1,184 +1,184 @@
 [
   {
-    "nom": "Espresso",
+    "name": "Espresso",
     "description": "Café fort et concentré préparé en faisant passer de l'eau chaude à travers du café finement moulu.",
     "reference": 100955890,
     "origine": "Italie",
-    "prix_kg": 20.99,
-    "caracteristiques": [
+    "price": 20.99,
+    "flavor": [
       "Corsé",
       "Épicé"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Columbian",
+    "name": "Columbian",
     "description": "Café moyennement corsé avec une acidité vive et une saveur riche.",
     "reference": 100955894,
     "origine": "Colombie",
-    "prix_kg": 18.75,
-    "caracteristiques": [
+    "price": 18.75,
+    "flavor": [
       "Acide"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Ethiopian Yirgacheffe",
+    "name": "Ethiopian Yirgacheffe",
     "description": "Réputé pour son arôme floral, son acidité vive et ses notes de saveur citronnée.",
     "reference": 105589090,
     "origine": "Éthiopie",
-    "prix_kg": 22.50,
-    "caracteristiques": [
+    "price": 22.50,
+    "flavor": [
       "Doux",
       "Fruité"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Brazilian Santos",
+    "name": "Brazilian Santos",
     "description": "Café doux et lisse avec un profil de saveur de noisette.",
     "reference": 134009550,
     "origine": "Brésil",
-    "prix_kg": 17.80,
-    "caracteristiques": [
+    "price": 17.80,
+    "flavor": [
       "Doux"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Guatemalan Antigua",
+    "name": "Guatemalan Antigua",
     "description": "Café corsé avec des nuances chocolatées et une pointe d'épice.",
     "reference": 256505890,
     "origine": "Guatemala",
-    "prix_kg": 21.25,
-    "caracteristiques": [
+    "price": 21.25,
+    "flavor": [
       "Corsé"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Kenyan AA",
+    "name": "Kenyan AA",
     "description": "Café complexe connu pour son acidité rappelant le vin et ses saveurs fruitées.",
     "reference": 295432730,
     "origine": "Kenya",
-    "prix_kg": 23.70,
-    "caracteristiques": [
+    "price": 23.70,
+    "flavor": [
       "Doux",
       "Acide"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Sumatra Mandheling",
+    "name": "Sumatra Mandheling",
     "description": "Café profond et terreux avec un corps lourd et une faible acidité.",
     "reference": 302932754,
     "origine": "Indonésie",
-    "prix_kg": 19.95,
-    "caracteristiques": [
+    "price": 19.95,
+    "flavor": [
       "Corsé"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Costa Rican Tarrazu",
+    "name": "Costa Rican Tarrazu",
     "description": "Café vif et net avec une finition propre et une acidité vive.",
     "reference": 327302954,
     "origine": "Costa Rica",
-    "prix_kg": 24.50,
-    "caracteristiques": [
+    "price": 24.50,
+    "flavor": [
       "Acide"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Vietnamese Robusta",
+    "name": "Vietnamese Robusta",
     "description": "Café audacieux et fort avec une saveur robuste distinctive.",
     "reference": 549549090,
     "origine": "Vietnam",
-    "prix_kg": 16.75,
-    "caracteristiques": [
+    "price": 16.75,
+    "flavor": [
       "Épicé"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Tanzanian Peaberry",
+    "name": "Tanzanian Peaberry",
     "description": "Acidité vive avec un profil de saveur rappelant le vin et un corps moyen.",
     "reference": 582954954,
     "origine": "Tanzanie",
-    "prix_kg": 26.80,
-    "caracteristiques": [
+    "price": 26.80,
+    "flavor": [
       "Fruité",
       "Corsé"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Jamaican Blue Mountain",
+    "name": "Jamaican Blue Mountain",
     "description": "Reconnu pour sa saveur douce, son acidité vive et son absence d'amertume.",
     "reference": 589100954,
     "origine": "Jamaïque",
-    "prix_kg": 39.25,
-    "caracteristiques": [
+    "price": 39.25,
+    "flavor": [
       "Doux"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Rwandan Bourbon",
+    "name": "Rwandan Bourbon",
     "description": "Café avec des notes florales prononcées, une acidité vive et un corps moyen.",
     "reference": 650753915,
     "origine": "Rwanda",
-    "prix_kg": 21.90,
-    "caracteristiques": [
+    "price": 21.90,
+    "flavor": [
       "Fruité"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Panamanian Geisha",
+    "name": "Panamanian Geisha",
     "description": "Café rare aux arômes floraux complexes, une acidité brillante et un profil de saveur distinctif.",
     "reference": 795501340,
     "origine": "Panama",
-    "prix_kg": 42.00,
-    "caracteristiques": [
+    "price": 42.00,
+    "flavor": [
       "Fruité"
     ],
-    "disponible": true
+    "available": true
   },
   {
-    "nom": "Peruvian Arabica",
+    "name": "Peruvian Arabica",
     "description": "Café équilibré avec des notes de chocolat, une acidité modérée et un corps velouté.",
     "reference": 954589100,
     "origine": "Pérou",
-    "prix_kg": 19.40,
-    "caracteristiques": [
+    "price": 19.40,
+    "flavor": [
       "Corsé",
       "Chocolaté"
     ],
-    "disponible": false
+    "available": false
   },
   {
-    "nom": "Hawaiian Kona",
+    "name": "Hawaiian Kona",
     "description": "Café rare au goût riche, une acidité douce et des nuances subtiles.",
     "reference": 958090105,
     "origine": "Hawaï",
-    "prix_kg": 55.75,
-    "caracteristiques": [
+    "price": 55.75,
+    "flavor": [
       "Doux"
     ],
-    "disponible": false
+    "available": false
   },
   {
-    "nom": "Nicaraguan Maragogipe",
+    "name": "Nicaraguan Maragogipe",
     "description": "Café avec des notes de fruits, une acidité vive et un corps plein.",
     "reference": 691550753,
     "origine": "Nicaragua",
-    "prix_kg": 28.60,
-    "caracteristiques": [
+    "price": 28.60,
+    "flavor": [
       "Corsé",
       "Fruité"
     ],
-    "disponible": false
+    "available": false
   }
 ]
