@@ -1,10 +1,19 @@
-import catalogue from './../data/cafes.json' with { type: 'json'};
+import catalogueDataMapper from "../datamappers/catalogue.datamappers.js";
 
 const catalogueController = {
-  listCafes(req, res) {
-    res.render('catalogue', {
-      cafes: catalogue
-    });
+  async listCoffee(req, res) {
+    try {
+      const dataCoffee = await catalogueDataMapper.findAllCoffee();
+      res.render(
+        'catalogue',
+        {
+          coffee: dataCoffee,
+        }
+      );
+    } catch (error) {
+      console.error('Erreur lors de la récupération des cafés', error);
+      res.status(500).send('Erreur lors de la récupération des cafés');
+    }
   }
 };
 

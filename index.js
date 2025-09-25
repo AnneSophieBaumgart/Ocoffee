@@ -16,6 +16,9 @@ const PORT = process.env.PORT || 3000;
 // ajout du dossier public comme dossier statique
 app.use(express.static('./app/public'));
 
+// ajout du middleware qui va passer le corps dse requêtes HTPP
+app.use(express.urlencoded({ exetended: true }));
+
 //importation des routes
 app.use(router);
 
