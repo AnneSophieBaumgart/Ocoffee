@@ -4,6 +4,7 @@ const catalogueDataMapper = {
   async findAllCoffee() {
     const result = await client.query(`
       SELECT
+        coffee.*,
         coffee.name AS name_coffee,
         coffee.reference,
         coffee.price,

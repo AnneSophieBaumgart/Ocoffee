@@ -11,14 +11,14 @@
           <img src="../images/coffees/<%= coffee.reference %>.png" alt="<%= coffee.name %>" />
           <div>
             <h2>
-              <%= coffee.name_coffee %>
+              <%= coffee.name %>
             </h2>
             <p>Origine <%= coffee.name_country %>
             </p>
             <p>
               <%= coffee.price %> €/kg
             </p>
-            <a class="button-outline" href="#">Voir le détail</a>
+            <a class="button-outline" href="/article/<%= coffee.id %>">Voir le détail</a>
           </div>
         </article>
         <% }) %>

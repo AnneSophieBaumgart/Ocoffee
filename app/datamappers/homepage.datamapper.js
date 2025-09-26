@@ -5,7 +5,7 @@ const homepageDataMapper = {
   async findAllCoffee() {
     const result = await client.query(`
       SELECT
-        name, reference
+        *
       FROM coffee
       LIMIT 3;
       `);

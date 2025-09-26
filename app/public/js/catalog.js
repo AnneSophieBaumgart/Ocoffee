@@ -5,6 +5,10 @@ function initButtonHidden() {
   const articlesList = document.getElementById('articles-list');
 
   button.addEventListener('click', () => {
-    articlesList.classList.remove('only-display-3-articles');
+    if (articlesList.classList.contains('only-display-3-articles')) {
+      articlesList.classList.remove('only-display-3-articles');
+    } else {
+      articlesList.classList.add('only-display-3-articles');
+    }
   });
-}
+};
