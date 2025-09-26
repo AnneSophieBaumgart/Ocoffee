@@ -92,7 +92,7 @@
 }
 
 #histoire article {
-  max-width: 50rem;
+  max-width: 80rem;
   width: 100%;
 }
 
@@ -118,6 +118,7 @@
     font-size: 2rem;
     font-weight: bold;
     gap: 1rem;
+    margin-bottom: 1rem;
 }
 
 #histoire p {
