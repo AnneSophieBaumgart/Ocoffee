@@ -1,4 +1,4 @@
-#catalog h1 {
+#catalog h1  {
   padding: 4.5rem;
   background-image: url(../images/coffees/256505890.png);
   border-radius: 0.5rem;
@@ -38,14 +38,15 @@
   text-align: end;
 }
 
-#catalog article h2 {
+#catalog article h2  {
   margin-bottom: 1rem;
 }
 
-#catalog article a {
+#catalog article a  {
   margin-top: 1rem;
 }
 
-#catalog button {
+#catalog button  {
   margin: 2rem auto 0 auto;
 }
+

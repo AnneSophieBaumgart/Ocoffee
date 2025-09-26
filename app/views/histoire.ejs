@@ -1,0 +1,45 @@
+<%- include('partials/header') %>
+
+  <section id="histoire">
+
+    <h1>Notre histoire</h1>
+    <div class="histoire histoire-articles" id="articles-list">
+
+      <article>
+        <div>
+          <h2>Qui sommes-nous ?</h2>
+          <% histoire.qui_sommes_nous.forEach(paragraphe=> { %>
+            <p>
+              <%= paragraphe %>
+            </p>
+            <% }) %>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h2>Ambiance de la boutique</h2>
+          <% histoire.ambiance_boutique.forEach(paragraphe=> { %>
+            <p>
+              <%= paragraphe %>
+            </p>
+            <% }) %>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h2>Notre savoir faire</h2>
+          <% histoire.notre_savoir_faire.forEach(paragraphe=> { %>
+            <p>
+              <%= paragraphe %>
+            </p>
+            <% }) %>
+        </div>
+      </article>
+    </div>
+
+    <a href="/" class="button">Retour à l'accueil</a>
+  </section>
+
+
+
+  <%- include('partials/footer') %>
